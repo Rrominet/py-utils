@@ -116,7 +116,7 @@ def ping(host):
             ["ping", "-c", "1", host],
             stdout=subprocess.DEVNULL,
             stderr=subprocess.DEVNULL,
-            timeout=30
+            timeout=5
         )
 
         return result.returncode == 0

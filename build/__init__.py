@@ -918,7 +918,7 @@ class Project :
         self.useThreads = False
 
     def addEmiscriptenFlags(self) :
-        self.flags += ["-sFETCH", "-sLLD_REPORT_UNDEFINED", "-lembind", "-std=c++17", "-fexceptions"]
+        self.flags += ["-sFETCH", "-sLLD_REPORT_UNDEFINED", "-std=c++17", "-fexceptions"]
 
     #filepath is relative the project build dir
     def write(self, filepath, content) :
